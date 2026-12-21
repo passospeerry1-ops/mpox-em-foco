@@ -2,833 +2,790 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Mpox em Foco | Guia de informação e prevenção</title>
-  <meta name="description" content="Conheça a mpox: sintomas, transmissão, prevenção, vacinação, diagnóstico e orientações de saúde com fontes oficiais.">
-  <meta name="robots" content="index, follow">
+  <title>Mpox em Foco | Informação, prevenção e saúde</title>
+  <meta name="description" content="Conheça a mpox: sintomas, transmissão, prevenção, vacinação, tratamento e atualizações oficiais no Brasil. Informação clara e confiável.">
+  <meta name="keywords" content="mpox, varíola dos macacos, sintomas, prevenção, vacina mpox, saúde">
   <meta name="author" content="Mpox em Foco">
-  <meta name="theme-color" content="#087f5b">
-  <link rel="canonical" href="https://passospeerry1-ops.github.io/mpox-em-foco/">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#073f35">
 
-  <meta property="og:type" content="website">
   <meta property="og:title" content="Mpox em Foco">
-  <meta property="og:description" content="Informação clara e confiável sobre mpox.">
+  <meta property="og:description" content="Informação clara e confiável sobre a mpox.">
+  <meta property="og:type" content="website">
   <meta property="og:url" content="https://passospeerry1-ops.github.io/mpox-em-foco/">
+
+  <link rel="canonical" href="https://passospeerry1-ops.github.io/mpox-em-foco/">
 
   <style>
     :root {
-      --green: #087f5b;
-      --green-dark: #064b39;
-      --green-light: #e9f7f0;
-      --ink: #1c3028;
-      --muted: #61736a;
-      --paper: #f7faf8;
-      --white: #fff;
-      --line: #e2ebe5;
-      --warning: #fff6e5;
-      --shadow: 0 12px 35px rgba(15, 65, 45, .07);
+      --green: #08745b;
+      --dark: #073f35;
+      --light: #eaf7f1;
+      --text: #24332f;
+      --muted: #62736d;
+      --white: #ffffff;
+      --border: #dce9e3;
+      --shadow: 0 12px 35px rgba(7, 63, 53, .08);
     }
 
     * {
-      box-sizing: border-box;
       margin: 0;
       padding: 0;
-    }
-
-    html {
+      box-sizing: border-box;
       scroll-behavior: smooth;
-      scroll-padding-top: 90px;
     }
 
     body {
-      font-family: Inter, Arial, Helvetica, sans-serif;
-      color: var(--ink);
-      background: var(--paper);
-      line-height: 1.75;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f7faf8;
+      color: var(--text);
+      line-height: 1.7;
     }
 
     a {
       color: var(--green);
     }
 
-    button, a {
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    a:focus-visible, button:focus-visible,
-    summary:focus-visible {
-      outline: 3px solid #f0b429;
-      outline-offset: 4px;
-    }
-
-    .topline {
-      height: 5px;
-      background: linear-gradient(90deg, #07543f, #13a875, #8bd9b6);
+    .topbar {
+      background: var(--dark);
+      color: white;
+      text-align: center;
+      padding: 9px 15px;
+      font-size: 13px;
     }
 
     header {
-      background: rgba(255,255,255,.97);
-      border-bottom: 1px solid var(--line);
+      background: white;
+      border-bottom: 1px solid var(--border);
       position: sticky;
       top: 0;
-      z-index: 20;
-      backdrop-filter: blur(12px);
+      z-index: 100;
     }
 
-    .nav-wrap {
-      max-width: 1160px;
+    .nav {
+      max-width: 1150px;
       margin: auto;
-      padding: 13px 22px;
+      padding: 17px 22px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 20px;
     }
 
-    .brand {
-      text-decoration: none;
-      color: var(--green-dark);
+    .logo {
+      color: var(--dark);
       font-size: 22px;
-      font-weight: 850;
-      letter-spacing: -.8px;
-      white-space: nowrap;
-    }
-
-    .brand span {
-      color: #13a875;
-    }
-
-    .nav-links {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 17px;
-    }
-
-    .nav-links a {
+      font-weight: 800;
       text-decoration: none;
-      color: #344a40;
+      letter-spacing: -.7px;
+    }
+
+    .logo span {
+      color: var(--green);
+    }
+
+    nav {
+      display: flex;
+      gap: 17px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    nav a {
+      color: #34443e;
+      text-decoration: none;
       font-size: 13px;
       font-weight: 700;
     }
 
-    .nav-links a:hover {
+    nav a:hover {
       color: var(--green);
     }
 
     .hero {
+      background: linear-gradient(125deg, #073f35, #08745b);
       color: white;
-      padding: 94px 22px 88px;
-      background:
-        radial-gradient(circle at 85% 15%, rgba(129,239,190,.2), transparent 28%),
-        linear-gradient(130deg, #064b39 0%, #087f5b 58%, #0ca878 100%);
+      padding: 85px 22px;
     }
 
     .hero-inner {
-      max-width: 1080px;
+      max-width: 1100px;
       margin: auto;
     }
 
-    .eyebrow {
+    .tag {
       display: inline-block;
-      border: 1px solid rgba(255,255,255,.35);
-      background: rgba(255,255,255,.1);
-      border-radius: 50px;
-      padding: 6px 14px;
+      background: rgba(255,255,255,.14);
+      border: 1px solid rgba(255,255,255,.25);
+      padding: 7px 13px;
+      border-radius: 30px;
       font-size: 12px;
-      font-weight: 700;
-      letter-spacing: .5px;
-      margin-bottom: 22px;
+      margin-bottom: 20px;
     }
 
     .hero h1 {
-      max-width: 790px;
-      font-size: clamp(38px, 6vw, 64px);
-      line-height: 1.09;
-      letter-spacing: -2px;
+      font-size: clamp(35px, 6vw, 58px);
+      line-height: 1.1;
+      max-width: 750px;
       margin-bottom: 22px;
     }
 
     .hero p {
-      max-width: 660px;
-      font-size: 18px;
-      color: #e6fff3;
+      color: #e2f2eb;
+      font-size: 17px;
+      max-width: 680px;
+      margin-bottom: 28px;
     }
 
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 30px;
-    }
-
-    .btn {
+    .hero-button {
       display: inline-block;
-      padding: 12px 21px;
-      border-radius: 8px;
+      background: white;
+      color: var(--dark);
+      padding: 13px 22px;
+      border-radius: 9px;
       text-decoration: none;
-      font-size: 14px;
       font-weight: 800;
     }
 
-    .btn-white {
-      color: var(--green-dark);
-      background: white;
-    }
-
-    .btn-outline {
-      color: white;
-      border: 1px solid rgba(255,255,255,.6);
-    }
-
-    .trust-strip {
-      background: white;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .trust-inner {
-      max-width: 1080px;
-      margin: auto;
-      padding: 17px 22px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 18px 35px;
-      justify-content: space-between;
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    .trust-inner strong {
-      color: var(--green-dark);
+    .hero-button:hover {
+      background: #e7f5ed;
     }
 
     .container {
-      max-width: 1080px;
+      max-width: 1100px;
       margin: auto;
-      padding: 66px 22px;
+      padding: 65px 22px;
     }
 
-    .section-head {
+    .section-title {
+      color: var(--dark);
+      font-size: 30px;
+      line-height: 1.2;
+      margin-bottom: 13px;
+    }
+
+    .section-intro {
+      color: var(--muted);
       max-width: 760px;
       margin-bottom: 30px;
     }
 
-    .kicker {
-      color: var(--green);
-      font-size: 12px;
-      font-weight: 850;
-      text-transform: uppercase;
-      letter-spacing: 1.3px;
-      margin-bottom: 8px;
-    }
-
-    h2 {
-      color: var(--green-dark);
-      font-size: clamp(27px, 4vw, 36px);
-      line-height: 1.2;
-      letter-spacing: -.8px;
-      margin-bottom: 14px;
-    }
-
-    h3 {
-      color: var(--green-dark);
-      font-size: 19px;
-      margin: 24px 0 9px;
-    }
-
-    p {
-      margin: 0 0 15px;
-    }
-
-    .lead {
-      color: var(--muted);
-      font-size: 17px;
-    }
-
-    .highlight {
-      background: var(--green-light);
-      border-left: 4px solid var(--green);
-      padding: 19px 21px;
-      border-radius: 8px;
-      margin: 24px 0;
-    }
-
-    .highlight strong {
-      color: var(--green-dark);
-    }
-
-    .cards {
+    .grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 17px;
-      margin-top: 27px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
     }
 
     .card {
       background: white;
-      border: 1px solid var(--line);
-      border-radius: 13px;
-      padding: 23px;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 25px;
       box-shadow: var(--shadow);
     }
 
-    .card-icon {
-      width: 44px;
-      height: 44px;
-      border-radius: 12px;
-      background: var(--green-light);
-      display: grid;
-      place-items: center;
-      font-size: 22px;
-      margin-bottom: 15px;
-    }
-
     .card h3 {
-      margin: 0 0 8px;
-      font-size: 17px;
+      color: var(--dark);
+      margin-bottom: 10px;
+      font-size: 19px;
     }
 
     .card p {
       color: var(--muted);
       font-size: 14px;
-      margin: 0;
+    }
+
+    .icon {
+      width: 43px;
+      height: 43px;
+      display: grid;
+      place-items: center;
+      background: var(--light);
+      border-radius: 12px;
+      font-size: 22px;
+      margin-bottom: 17px;
     }
 
     .soft-section {
-      background: #edf6f0;
+      background: var(--light);
     }
 
-    .two-col {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 35px;
-      align-items: start;
-    }
-
-    ul {
-      padding-left: 22px;
-      margin: 12px 0 20px;
-    }
-
-    li {
-      padding-left: 4px;
-      margin-bottom: 9px;
-    }
-
-    .steps {
-      display: grid;
-      gap: 14px;
-      margin-top: 25px;
-    }
-
-    .step {
-      display: flex;
-      gap: 15px;
-      align-items: flex-start;
+    .content-box {
       background: white;
-      border: 1px solid var(--line);
-      padding: 17px;
-      border-radius: 11px;
-    }
-
-    .step-number {
-      min-width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      background: var(--green);
-      color: white;
-      font-weight: 800;
-    }
-
-    .step p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .warning {
-      background: var(--warning);
-      border: 1px solid #f0dfb8;
-      padding: 20px;
-      border-radius: 10px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 30px;
       margin-top: 22px;
     }
 
-    .faq-list {
-      display: grid;
+    .content-box h3 {
+      color: var(--dark);
+      margin: 20px 0 8px;
+    }
+
+    .content-box h3:first-child {
+      margin-top: 0;
+    }
+
+    .content-box p {
+      margin-bottom: 12px;
+    }
+
+    .content-box ul {
+      padding-left: 22px;
+      margin: 10px 0 15px;
+    }
+
+    .content-box li {
+      margin-bottom: 7px;
+    }
+
+    .notice {
+      background: #fff8e8;
+      border-left: 4px solid #d49a28;
+      border-radius: 8px;
+      padding: 17px 20px;
+      margin-top: 20px;
+      color: #5c4a24;
+    }
+
+    .news-card {
+      display: flex;
+      flex-direction: column;
       gap: 12px;
     }
 
-    details {
-      background: white;
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      padding: 0 18px;
+    .news-date {
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
     }
 
-    summary {
-      padding: 17px 0;
-      cursor: pointer;
-      font-weight: 750;
-      color: var(--green-dark);
-    }
-
-    details p {
-      color: var(--muted);
-      font-size: 14px;
-      padding-bottom: 16px;
-      margin: 0;
-    }
-
-    .source-list {
-      display: grid;
-      gap: 12px;
-      margin-top: 24px;
-    }
-
-    .source-link {
-      display: flex;
-      justify-content: space-between;
-      gap: 15px;
-      background: white;
-      border: 1px solid var(--line);
-      padding: 17px 19px;
-      border-radius: 9px;
+    .news-card a {
+      display: inline-block;
+      margin-top: 8px;
+      font-weight: 800;
       text-decoration: none;
-      font-weight: 750;
     }
 
-    .source-link:hover {
-      border-color: var(--green);
-      background: var(--green-light);
-    }
-
-    .source-link span:last-child {
-      white-space: nowrap;
-    }
-
-    .legal-section {
-      border-top: 1px solid var(--line);
-      background: white;
-    }
-
-    .legal-section .container {
-      padding-top: 48px;
-      padding-bottom: 48px;
-    }
-
-    .legal-section p {
-      color: #53665c;
-      font-size: 14px;
-    }
-
-    .legal-section h3 {
-      font-size: 16px;
-    }
-
-    footer {
-      background: #063e2f;
-      color: #e8fff3;
-      padding: 43px 22px;
-    }
-
-    .footer-inner {
-      max-width: 1080px;
-      margin: auto;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 25px;
-    }
-
-    .footer-brand {
-      font-size: 22px;
-      font-weight: 850;
-      margin-bottom: 9px;
-    }
-
-    footer p {
-      color: #c4e8d5;
-      font-size: 13px;
-    }
-
-    footer a {
-      color: white;
-      text-decoration: none;
-      font-size: 13px;
-      margin-right: 14px;
-    }
-
-    footer a:hover {
+    .news-card a:hover {
       text-decoration: underline;
     }
 
-    .copyright {
-      max-width: 1080px;
-      margin: 25px auto 0;
-      padding-top: 19px;
-      border-top: 1px solid rgba(255,255,255,.17);
-      font-size: 12px;
-      color: #b8d7c7;
+    .stat {
+      font-size: 31px;
+      color: var(--green);
+      font-weight: 800;
+      margin-bottom: 5px;
     }
 
-    .back-top {
-      display: inline-block;
-      margin-top: 18px;
-      font-size: 13px;
+    .faq-item {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 12px;
+      overflow: hidden;
+    }
+
+    .faq-item summary {
+      padding: 18px 20px;
+      cursor: pointer;
+      font-weight: 800;
+      color: var(--dark);
+    }
+
+    .faq-answer {
+      padding: 0 20px 20px;
+      color: var(--muted);
+    }
+
+    .source-list a {
+      display: block;
+      margin: 12px 0;
       font-weight: 700;
+      text-decoration: none;
     }
 
-    @media(max-width: 800px) {
-      .cards {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+    .source-list a:hover {
+      text-decoration: underline;
+    }
+
+    .about-box {
+      background: var(--dark);
+      color: white;
+      border-radius: 18px;
+      padding: 35px;
+    }
+
+    .about-box h2 {
+      margin-bottom: 13px;
+    }
+
+    .about-box p {
+      color: #e0eee8;
+    }
+
+    footer {
+      background: #062e28;
+      color: white;
+      padding: 38px 22px;
+    }
+
+    .footer-inner {
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin: 17px 0;
+    }
+
+    .footer-links a {
+      color: #d7eee4;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    footer p {
+      color: #b9d1c7;
+      font-size: 12px;
+      margin-top: 10px;
+    }
+
+    @media (max-width: 800px) {
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
       }
 
-      .two-col {
-        grid-template-columns: 1fr;
-      }
-
-      .nav-wrap {
+      .nav {
         flex-direction: column;
-        gap: 10px;
       }
 
-      .nav-links {
+      nav {
         justify-content: center;
-        gap: 10px 15px;
       }
     }
 
-    @media(max-width: 520px) {
-      .hero {
-        padding: 68px 20px;
-      }
-
-      .hero h1 {
-        letter-spacing: -1.2px;
-      }
-
-      .hero p {
-        font-size: 16px;
-      }
-
-      .cards {
+    @media (max-width: 560px) {
+      .grid {
         grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 65px 20px;
       }
 
       .container {
-        padding: 49px 19px;
+        padding: 48px 18px;
       }
 
-      .trust-inner {
-        justify-content: flex-start;
-        gap: 9px 18px;
+      .section-title {
+        font-size: 26px;
       }
 
-      .source-link {
-        font-size: 13px;
+      .content-box,
+      .about-box {
+        padding: 22px;
       }
-    }
 
-    @media(prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
+      nav {
+        gap: 11px;
+      }
+
+      nav a {
+        font-size: 12px;
       }
     }
   </style>
 </head>
 
-<body id="topo">
+<body>
 
-<div class="topline"></div>
-
-<header>
-  <div class="nav-wrap">
-    <a class="brand" href="#topo">Mpox <span>em Foco</span></a>
-
-    <nav class="nav-links" aria-label="Navegação principal">
-      <a href="#sobre">Sobre</a>
-      <a href="#sintomas">Sintomas</a>
-      <a href="#transmissao">Transmissão</a>
-      <a href="#prevencao">Prevenção</a>
-      <a href="#vacina">Vacina</a>
-      <a href="#duvidas">Dúvidas</a>
-    </nav>
-  </div>
-</header>
-
-<main>
-
-  <section class="hero">
-    <div class="hero-inner">
-      <span class="eyebrow">INFORMAÇÃO • SAÚDE • PREVENÇÃO</span>
-      <h1>Entender a mpox é um passo para se proteger.</h1>
-      <p>
-        Um guia informativo para conhecer a doença, identificar seus
-        principais sinais e encontrar orientações confiáveis.
-      </p>
-
-      <div class="hero-actions">
-        <a class="btn btn-white" href="#sobre">Conhecer a mpox</a>
-        <a class="btn btn-outline" href="#prevencao">Ver como prevenir</a>
-      </div>
-    </div>
-  </section>
-
-  <div class="trust-strip">
-    <div class="trust-inner">
-      <span><strong>Conteúdo educativo</strong></span>
-      <span>Fontes oficiais de saúde</span>
-      <span>Atualização editorial: 21/12/2026</span>
-    </div>
+  <div class="topbar">
+    Informação responsável e fontes oficiais sobre a mpox.
   </div>
 
-  <section class="container" id="sobre">
-    <div class="section-head">
-      <div class="kicker">Conheça a doença</div>
-      <h2>O que é mpox?</h2>
-      <p class="lead">
-        A mpox é uma doença infecciosa causada pelo vírus MPXV,
-        pertencente ao gênero Orthopoxvirus.
-      </p>
+  <header>
+    <div class="nav">
+      <a class="logo" href="#inicio">Mpox <span>em Foco</span></a>
+
+      <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#sintomas">Sintomas</a>
+        <a href="#prevencao">Prevenção</a>
+        <a href="#brasil">No Brasil</a>
+        <a href="#noticias">Notícias</a>
+        <a href="#mitos">Mitos e verdades</a>
+      </nav>
     </div>
+  </header>
 
-    <p>
-      A doença pode provocar lesões na pele e nas mucosas, febre,
-      dor de cabeça, dores musculares, calafrios, fraqueza e aumento
-      dos linfonodos, conhecidos como ínguas.
-    </p>
+  <main>
 
-    <p>
-      A mpox é uma zoonose, ou seja, uma doença que pode ser transmitida
-      entre animais e seres humanos. A transmissão também pode ocorrer
-      entre pessoas.
-    </p>
+    <section class="hero" id="inicio">
+      <div class="hero-inner">
+        <span class="tag">SAÚDE • INFORMAÇÃO • PREVENÇÃO</span>
 
-    <div class="highlight">
-      <strong>Uma informação importante:</strong>
-      qualquer pessoa pode contrair mpox após exposição ao vírus.
-      A doença não está relacionada à aparência, identidade ou condição
-      social de alguém. Evitar preconceito também faz parte da prevenção.
-    </div>
+        <h1>Conhecimento é uma forma de proteção.</h1>
 
-    <h3>A mpox é sempre grave?</h3>
-    <p>
-      Não. Muitos casos apresentam evolução leve ou moderada.
-      Entretanto, algumas pessoas podem desenvolver complicações
-      e precisam de acompanhamento de saúde.
-    </p>
-  </section>
-
-  <section class="soft-section" id="sintomas">
-    <div class="container">
-      <div class="section-head">
-        <div class="kicker">Reconheça os sinais</div>
-        <h2>Principais sintomas da mpox</h2>
-        <p class="lead">
-          Os sintomas variam de pessoa para pessoa.
-          Nem todos aparecem ao mesmo tempo.
-        </p>
-      </div>
-
-      <div class="cards">
-        <article class="card">
-          <div class="card-icon">🌡️</div>
-          <h3>Febre</h3>
-          <p>Aumento da temperatura corporal, que pode surgir no início da infecção.</p>
-        </article>
-
-        <article class="card">
-          <div class="card-icon">●</div>
-          <h3>Lesões na pele</h3>
-          <p>Erupções, manchas, bolhas ou feridas que podem aparecer em diferentes partes do corpo.</p>
-        </article>
-
-        <article class="card">
-          <div class="card-icon">🤕</div>
-          <h3>Dor de cabeça</h3>
-          <p>Desconforto ou dor na cabeça durante a infecção.</p>
-        </article>
-
-        <article class="card">
-          <div class="card-icon">💪</div>
-          <h3>Dores musculares</h3>
-          <p>Dores no corpo e desconforto muscular podem ocorrer.</p>
-        </article>
-
-        <article class="card">
-          <div class="card-icon">❄️</div>
-          <h3>Calafrios e fraqueza</h3>
-          <p>Algumas pessoas sentem frio, cansaço e fraqueza.</p>
-        </article>
-
-        <article class="card">
-          <div class="card-icon">🩺</div>
-          <h3>Ínguas</h3>
-          <p>O aumento dos linfonodos pode causar inchaços no pescoço, axilas ou virilha.</p>
-        </article>
-      </div>
-
-      <div class="highlight">
-        <strong>Atenção:</strong>
-        algumas pessoas apresentam poucas lesões ou não têm febre.
-        A ausência de um sintoma não descarta a possibilidade de mpox.
-      </div>
-    </div>
-  </section>
-
-  <section class="container" id="transmissao">
-    <div class="section-head">
-      <div class="kicker">Como o vírus se espalha</div>
-      <h2>Como acontece a transmissão?</h2>
-      <p class="lead">
-        A transmissão ocorre principalmente pelo contato próximo
-        e direto com uma pessoa infectada.
-      </p>
-    </div>
-
-    <div class="two-col">
-      <div>
-        <h3>Formas de transmissão</h3>
-        <ul>
-          <li>Contato direto com lesões ou feridas na pele.</li>
-          <li>Contato com secreções e fluidos corporais.</li>
-          <li>Contato íntimo com uma pessoa infectada.</li>
-          <li>Contato com partículas e gotículas respiratórias em situações próximas e prolongadas.</li>
-          <li>Compartilhamento de roupas, toalhas, lençóis e objetos contaminados.</li>
-          <li>Contato com animais infectados.</li>
-        </ul>
-      </div>
-
-      <div>
-        <h3>Quando a pessoa pode transmitir?</h3>
         <p>
-          A transmissão pode ocorrer desde o início dos sintomas
-          até que todas as lesões tenham cicatrizado completamente
-          e uma nova camada de pele tenha se formado.
+          Entenda o que é a mpox, conheça os principais sintomas,
+          saiba como acontece a transmissão e descubra as formas
+          de prevenção com informações claras e responsáveis.
         </p>
 
-        <h3>Quanto tempo demora para aparecerem os sintomas?</h3>
+        <a class="hero-button" href="#sobre">Conheça a mpox</a>
+      </div>
+    </section>
+
+    <section class="container" id="sobre">
+      <h2 class="section-title">O que é mpox?</h2>
+
+      <p class="section-intro">
+        A mpox é uma doença causada pelo vírus MPXV. Ela pode provocar
+        sintomas na pele e no corpo e exige atenção, informação e cuidados.
+      </p>
+
+      <div class="grid">
+        <article class="card">
+          <div class="icon">🔬</div>
+          <h3>Uma doença viral</h3>
+          <p>
+            A mpox é causada por um vírus da família Poxviridae,
+            conhecido como MPXV.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="icon">🩺</div>
+          <h3>Tem acompanhamento</h3>
+          <p>
+            O atendimento de saúde ajuda a avaliar os sintomas,
+            orientar os cuidados e acompanhar a recuperação.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="icon">🛡️</div>
+          <h3>A prevenção importa</h3>
+          <p>
+            Medidas de higiene e evitar contato próximo com lesões
+            suspeitas ajudam a reduzir o risco de transmissão.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="soft-section" id="sintomas">
+      <div class="container">
+        <h2 class="section-title">Quais são os sintomas?</h2>
+
+        <p class="section-intro">
+          Os sintomas podem variar de pessoa para pessoa. Algumas
+          manifestações possíveis incluem:
+        </p>
+
+        <div class="grid">
+          <article class="card">
+            <div class="icon">🌡️</div>
+            <h3>Febre</h3>
+            <p>Aumento da temperatura corporal.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon">⚡</div>
+            <h3>Dores no corpo</h3>
+            <p>Dor de cabeça, dores musculares e cansaço.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon">🩹</div>
+            <h3>Lesões na pele</h3>
+            <p>
+              Podem aparecer manchas, bolhas ou lesões em diferentes
+              partes do corpo.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="icon">🫧</div>
+            <h3>Ínguas</h3>
+            <p>
+              Aumento dos gânglios linfáticos, também chamados
+              de linfonodos.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="icon">😴</div>
+            <h3>Cansaço</h3>
+            <p>Sensação de fraqueza ou indisposição.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon">🩺</div>
+            <h3>Atenção aos sinais</h3>
+            <p>
+              Se houver suspeita de mpox, procure uma unidade
+              de saúde para avaliação.
+            </p>
+          </article>
+        </div>
+
+        <div class="notice">
+          <strong>Importante:</strong> somente um profissional de saúde
+          pode avaliar os sintomas e orientar a investigação.
+          Não tente fazer um diagnóstico apenas pela aparência da pele.
+        </div>
+      </div>
+    </section>
+
+    <section class="container" id="transmissao">
+      <h2 class="section-title">Como acontece a transmissão?</h2>
+
+      <p class="section-intro">
+        A transmissão pode acontecer principalmente pelo contato próximo
+        com uma pessoa infectada.
+      </p>
+
+      <div class="content-box">
+        <h3>Contato direto</h3>
         <p>
-          O período de incubação geralmente varia de 3 a 16 dias,
-          podendo chegar a 21 dias após a exposição.
+          O contato direto com lesões na pele, fluidos corporais ou
+          crostas de uma pessoa infectada pode transmitir o vírus.
         </p>
-      </div>
-    </div>
-  </section>
 
-  <section class="soft-section" id="prevencao">
-    <div class="container">
-      <div class="section-head">
-        <div class="kicker">Cuidados importantes</div>
-        <h2>Como prevenir a mpox?</h2>
-        <p class="lead">
-          Algumas atitudes ajudam a reduzir o risco de transmissão.
-        </p>
-      </div>
-
-      <div class="steps">
-        <div class="step">
-          <span class="step-number">1</span>
-          <div>
-            <strong>Evite contato com lesões suspeitas.</strong>
-            <p>Não toque em feridas, crostas ou erupções de pessoas com suspeita ou confirmação da doença.</p>
-          </div>
-        </div>
-
-        <div class="step">
-          <span class="step-number">2</span>
-          <div>
-            <strong>Não compartilhe objetos pessoais.</strong>
-            <p>Evite compartilhar toalhas, roupas, lençóis, utensílios e outros itens de uso pessoal.</p>
-          </div>
-        </div>
-
-        <div class="step">
-          <span class="step-number">3</span>
-          <div>
-            <strong>Higienize as mãos.</strong>
-            <p>Use água e sabão ou álcool em gel, especialmente após contato com objetos e superfícies.</p>
-          </div>
-        </div>
-
-        <div class="step">
-          <span class="step-number">4</span>
-          <div>
-            <strong>Cuide da limpeza dos ambientes.</strong>
-            <p>Lave roupas, toalhas e lençóis e limpe superfícies que possam estar contaminadas.</p>
-          </div>
-        </div>
-
-        <div class="step">
-          <span class="step-number">5</span>
-          <div>
-            <strong>Procure orientação de saúde.</strong>
-            <p>Se apresentar sintomas ou tiver contato de risco, procure um serviço de saúde.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="container" id="vacina">
-    <div class="section-head">
-      <div class="kicker">Imunização</div>
-      <h2>Existe vacina contra a mpox?</h2>
-      <p class="lead">
-        Sim. A vacina existe, mas a vacinação no Brasil é direcionada
-        a grupos específicos, conforme as orientações do Ministério da Saúde.
-      </p>
-    </div>
-
-    <p>
-      A estratégia de vacinação considera o risco de exposição e
-      de evolução para formas graves. Entre os grupos contemplados
-      nas orientações oficiais estão determinadas pessoas vivendo
-      com HIV, usuários de PrEP, profissionais de laboratório que
-      manipulam amostras do vírus e pessoas com exposição de médio
-      ou alto risco, após avaliação.
-    </p>
-
-    <div class="highlight">
-      <strong>Importante:</strong>
-      os critérios podem mudar conforme as recomendações técnicas
-      e a disponibilidade de doses. Consulte o Ministério da Saúde
-      ou o serviço de saúde responsável para saber se existe indicação
-      de vacinação no seu caso.
-    </div>
-
-    <p>
-      A vacina não substitui as medidas de prevenção.
-      Não existe recomendação de vacinação em massa para toda a população.
-    </p>
-  </section>
-
-  <section class="soft-section" id="diagnostico">
-    <div class="container">
-      <div class="section-head">
-        <div class="kicker">Avaliação profissional</div>
-        <h2>Como é feito o diagnóstico?</h2>
-      </div>
-
-      <p>
-        A avaliação começa com a análise dos sintomas, das lesões
-        e do histórico de contato. Quando indicado, o profissional
-        de saúde solicita exames laboratoriais para confirmar
-        a presença do vírus.
-      </p>
-
-      <p>
-        Não é possível confirmar mpox apenas por fotografias ou
-        pela leitura de informações na internet.
-      </p>
-
-      <div class="warning">
-        <strong>Quando procurar atendimento?</strong>
+        <h3>Objetos contaminados</h3>
         <p>
-          Procure uma unidade de saúde se apresentar lesões ou
-          erupções na pele, especialmente quando acompanhadas de
-          febre, ínguas ou outros sintomas. Ta
+          Roupas, toalhas e outros objetos que tiveram contato com
+          materiais contaminados também podem participar da transmissão.
+        </p>
+
+        <h3>Contato próximo</h3>
+        <p>
+          O contato físico próximo com uma pessoa infectada pode
+          representar risco de transmissão.
+        </p>
+      </div>
+    </section>
+
+    <section class="soft-section" id="prevencao">
+      <div class="container">
+        <h2 class="section-title">Como se prevenir?</h2>
+
+        <p class="section-intro">
+          Algumas atitudes simples ajudam a diminuir o risco de infecção.
+        </p>
+
+        <div class="grid">
+          <article class="card">
+            <div class="icon">🧼</div>
+            <h3>Higienize as mãos</h3>
+            <p>
+              Lave as mãos com água e sabão ou utilize álcool em gel.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="icon">🧺</div>
+            <h3>Cuide dos objetos</h3>
+            <p>
+              Evite compartilhar toalhas, roupas, lençóis e objetos pessoais.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="icon">🤝</div>
+            <h3>Evite contato de risco</h3>
+            <p>
+              Evite contato físico próximo com pessoas que apresentem
+              lesões suspeitas.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="icon">🏥</div>
+            <h3>Procure atendimento</h3>
+            <p>
+              Ao apresentar sintomas suspeitos, procure um serviço de saúde.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="icon">🧽</div>
+            <h3>Limpe superfícies</h3>
+            <p>
+              Faça a limpeza de superfícies e objetos de uso frequente.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="icon">📢</div>
+            <h3>Compartilhe informação</h3>
+            <p>
+              Busque informações em fontes confiáveis e evite espalhar
+              notícias falsas.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="container" id="vacinacao">
+      <h2 class="section-title">Vacinação contra a mpox</h2>
+
+      <p class="section-intro">
+        A vacina é uma ferramenta de proteção, mas sua indicação depende
+        dos critérios definidos pelas autoridades de saúde.
+      </p>
+
+      <div class="content-box">
+        <h3>Quem pode receber?</h3>
+        <p>
+          No Brasil, a vacinação é direcionada a grupos específicos,
+          conforme os critérios do Ministério da Saúde e a disponibilidade
+          de doses. Entre os grupos contemplados estão determinados
+          profissionais de laboratório, pessoas vivendo com HIV e
+          usuários de PrEP, além de situações específicas após exposição.
+        </p>
+
+        <h3>Existe vacinação em massa?</h3>
+        <p>
+          O Ministério da Saúde informa que a estratégia brasileira
+          não é de vacinação em massa. A distribuição das doses considera
+          os grupos prioritários e a situação epidemiológica.
+        </p>
+
+        <h3>Onde buscar orientação?</h3>
+        <p>
+          Consulte uma unidade de saúde ou o serviço de referência
+          responsável pelo seu acompanhamento. A equipe poderá verificar
+          os critérios atualizados e orientar sobre a vacinação.
+        </p>
+
+        <div class="notice">
+          As regras de vacinação podem mudar. Consulte sempre as
+          orientações oficiais antes de tomar qualquer decisão.
+        </div>
+      </div>
+    </section>
+
+    <section class="soft-section" id="tratamento">
+      <div class="container">
+        <h2 class="section-title">Existe tratamento?</h2>
+
+        <p class="section-intro">
+          O acompanhamento médico é importante para orientar os cuidados
+          e observar possíveis complicações.
+        </p>
+
+        <div class="content-box">
+          <p>
+            Segundo o Ministério da Saúde, não há medicamento específico
+            aprovado para tratar a mpox. O cuidado é voltado ao alívio
+            dos sintomas, à prevenção e ao tratamento de complicações
+            e ao suporte clínico.
+          </p>
+
+          <p>
+            A maioria dos casos apresenta melhora entre duas e quatro
+            semanas, mas a evolução pode variar.
+          </p>
+
+          <p>
+            Pessoas com suspeita ou confirmação devem seguir as
+            orientações dos profissionais de saúde, inclusive sobre
+            os cuidados para evitar transmitir o vírus.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container" id="brasil">
+      <h2 class="section-title">Mpox no Brasil</h2>
+
+      <p class="section-intro">
+        Acompanhar os dados nacionais ajuda a entender a situação
+        epidemiológica e a importância da prevenção.
+      </p>
+
+      <div class="grid">
+        <article class="card">
+          <div class="stat">2026</div>
+          <h3>Dados nacionais</h3>
+          <p>
+            O Ministério da Saúde divulgou informações sobre os casos
+            registrados no país ao longo de 2026.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="stat">3 mil</div>
+          <h3>Casos aproximados</h3>
+          <p>
+            Cerca de 3 mil casos foram registrados no Brasil em 2026,
+            conforme publicação oficial de 17 de dezembro.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="stat">25 mil</div>
+          <h3>Doses distribuídas</h3>
+          <p>
+            O Ministério anunciou a distribuição de 25 mil novas doses
+            da vacina contra a mpox em dezembro de 2026.
+          </p>
+        </article>
+      </div>
+
+      <div class="content-box">
+        <h3>O que os dados mostram?</h3>
+        <p>
+          Em publicação de 17 de dezembro de 2026, o Ministério da Saúde
+          informou que o Brasil registrou cerca de 3 mil casos naquele ano.
+          A publicação também relatou uma redução em comparação com
+          o período de maior número de registros em 2022.
+        </p>
+
+        <p>
+          Os números podem ser atualizados conforme novas notificações
+          e revisões dos dados. Por isso, é importante consultar os
+          painéis e boletins oficiais.
+        </p>
+
+        <a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox"
+           target="_blank" rel="noopener noreferrer">
+          Consultar informações oficiais do Ministério da Saúde →
+        </a>
+      </div>
+    </section>
+
+    <section class="soft-section" id="noticias">
+      <div class="container">
+        <h2 class="section-title">Notícias e atualizações</h2>
+
+        <p class="section-intro">
+          Confira publicações oficiais sobre vacinação, prevenção
+          e acompanhamento da mpox no Brasil.
+        </p>
+
+        <div class="grid">
+          <article class="card news-card">
+            <span class="news-date">17 de dezembro de 2026</span>
+            <h3>Novas doses da vacina contra a mpox</h3>
+            <p>
+              O Ministério da Saúde anunciou o início da distribuição
+              de 25 mil novas doses e informou sobre a solicitação
+              de mais doses para o Brasil.
+            </p>
+            <a href="https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mpox-ministerio-da-saude-inicia-distribuicao-das-25-mil-novas-doses-da-vacina-e-solicita-mais-127-mil-ao-fundo-da-organizacao-pan-americana-da-saude/"
+               target="_blank" rel="noopener noreferrer">
+              Ler notícia oficial →
+            </a>
+         
