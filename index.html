@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Informações claras e responsáveis sobre Mpox: transmissão, sintomas, prevenção e quando procurar atendimento.">
+  <meta name="theme-color" content="#102b27">
+  <title>Mpox em Foco | Informação que protege</title>
+  <style>
+    :root{--ink:#132b27;--muted:#60736e;--green:#176b55;--mint:#e9f5ef;--lime:#d5ef8c;--paper:#f8faf7;--white:#fff;--line:#dce7df;--orange:#f0a45c}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+    a{color:inherit} .wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{background:#102b27;color:white;position:sticky;top:0;z-index:5;border-bottom:1px solid #ffffff20}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:850;letter-spacing:-.5px;font-size:1.18rem;text-decoration:none;display:flex;align-items:center;gap:10px}
+    .brand-mark{width:34px;height:34px;border-radius:11px;background:var(--lime);color:var(--ink);display:grid;place-items:center;font-weight:900}
+    nav{display:flex;gap:24px;align-items:center}nav a{text-decoration:none;color:#d7e6df;font-size:.92rem}nav a:hover{color:var(--lime)}
+    .menu{display:none;background:transparent;color:white;border:1px solid #ffffff55;border-radius:9px;padding:8px 11px;font-size:1rem}
+    .hero{background:radial-gradient(circle at 80% 20%,#2b7d62 0,transparent 28%),linear-gradient(135deg,#102b27,#174b3c);color:white;padding:78px 0 70px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:45px}
+    .eyebrow{display:inline-flex;background:#ffffff18;border:1px solid #ffffff35;border-radius:99px;padding:6px 12px;color:#d9f0df;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+    h1{font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.02;letter-spacing:-.055em;margin:20px 0}
+    .hero p{font-size:1.12rem;color:#d7e8df;max-width:610px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;padding:12px 18px;border-radius:12px;text-decoration:none;font-weight:750;background:var(--lime);color:var(--ink)}
+    .btn.alt{background:#ffffff16;color:white;border:1px solid #ffffff55}
+    .hero-card{background:#ffffff12;border:1px solid #ffffff2e;border-radius:24px;padding:28px;backdrop-filter:blur(8px)}
+    .orb{height:150px;width:150px;margin:0 auto 18px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f4ffd2,#9bd47c 42%,#4b9874 75%);box-shadow:0 0 0 18px #ffffff0b,0 0 0 36px #ffffff08;position:relative}
+    .orb:before,.orb:after{content:"";position:absolute;border-radius:50%;background:#e7f6c8;width:15px;height:15px;box-shadow:35px 20px 0 #d4edb1,-28px 48px 0 #d4edb1,52px 80px 0 #d4edb1,-40px -12px 0 #d4edb1}
+    .orb:before{top:22px;left:60px}.orb:after{bottom:25px;right:35px;width:9px;height:9px}
+    .hero-card strong{display:block;text-align:center;font-size:1.12rem}.hero-card small{display:block;text-align:center;color:#d7e8df;margin-top:5px}
+    .notice{background:#fff6e9;border:1px solid #f4d7b4;border-left:5px solid var(--orange);padding:16px 18px;border-radius:14px;margin:26px auto;color:#604323}
+    main{padding:30px 0 70px}.section-head{margin:54px 0 22px;max-width:720px}.kicker{color:var(--green);font-size:.78rem;font-weight:850;letter-spacing:.09em;text-transform:uppercase}
+    h2{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.12;letter-spacing:-.035em;margin:8px 0 10px}.section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 8px 24px #193b2b08}
+    .icon{width:42px;height:42px;border-radius:13px;background:var(--mint);display:grid;place-items:center;font-size:1.3rem;margin-bottom:14px}
+    .card h3{margin:0 0 8px;font-size:1.12rem}.card p{margin:0;color:var(--muted);font-size:.95rem}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{background:var(--mint);border-radius:20px;padding:26px}.panel.white{background:white;border:1px solid var(--line)}
+    ul{padding-left:20px}li{margin:8px 0}.tag{display:inline-block;padding:4px 9px;background:#dff0e5;border-radius:8px;color:#205b46;font-size:.75rem;font-weight:800}
+    .faq{border:1px solid var(--line);border-radius:14px;background:white;margin:10px 0;overflow:hidden}.faq button{width:100%;border:0;background:white;padding:17px 18px;text-align:left;font:inherit;font-weight:750;color:var(--ink);display:flex;justify-content:space-between;cursor:pointer}.faq p{margin:0;padding:0 18px 18px;color:var(--muted)}
+    .sources{display:flex;flex-wrap:wrap;gap:12px}.sources a{background:white;border:1px solid var(--line);border-radius:12px;padding:12px 15px;text-decoration:none;font-weight:700;color:var(--green)}
+    footer{background:#102b27;color:#d6e6de;padding:32px 0}.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}.foot p{margin:5px 0;color:#b8ccc2;font-size:.9rem}.foot a{color:var(--lime)}
+    .disclaimer{font-size:.82rem;color:#b8ccc2;max-width:700px}
+    @media(max-width:760px){.hero{padding:55px 0}.hero-grid{grid-template-columns:1fr}.hero-card{max-width:380px}.cards{grid-template-columns:1fr}.split{grid-template-columns:1fr}nav{display:none;position:absolute;top:71px;left:0;right:0;background:#102b27;padding:18px 22px;flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:block}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio"><span class="brand-mark">M</span> Mpox em Foco</a>
+    <button class="menu" aria-label="Abrir menu" aria-expanded="false" onclick="toggleMenu()">Menu</button>
+    <nav id="nav"><a href="#sobre">O que é</a><a href="#sintomas">Sintomas</a><a href="#prevencao">Prevenção</a><a href="#duvidas">Dúvidas</a><a href="#fontes">Fontes</a></nav>
+  </div>
+</header>
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Informação de saúde, sem alarmismo</span>
+      <h1>Conhecimento que ajuda a proteger.</h1>
+      <p>Entenda o que é Mpox, como pode ser transmitida e quais cuidados ajudam a reduzir o risco. Informação clara, responsável e baseada em fontes de saúde.</p>
+      <div class="actions"><a class="btn" href="#sobre">Entenda a Mpox</a><a class="btn alt" href="#prevencao">Como se prevenir</a></div>
+    </div>
+    <div class="hero-card"><div class="orb" aria-hidden="true"></div><strong>Informação confiável começa com fontes confiáveis.</strong><small>Consulte orientações oficiais e procure um serviço de saúde quando necessário.</small></div>
+  </div>
+</section>
+<main class="wrap">
+  <div class="notice"><strong>Atenção:</strong> este site é educativo e não substitui avaliação médica. Não use estas informações para fazer autodiagnóstico. Se houver sintomas ou preocupação com exposição, procure uma unidade de saúde.</div>
+  <section id="sobre">
+    <div class="section-head"><span class="kicker">01 · Entenda</span><h2>O que é Mpox?</h2><p>Mpox é uma doença infecciosa causada pelo vírus monkeypox (MPXV). Ela pode afetar qualquer pessoa, e o contágio ocorre principalmente por contato próximo com alguém infectado.</p></div>
+    <div class="cards">
+      <article class="card"><div class="icon">🧬</div><h3>É uma infecção viral</h3><p>A Mpox é causada por um vírus da mesma família de outros ortopoxvírus.</p></article>
+      <article class="card"><div class="icon">🤝</div><h3>Contato próximo importa</h3><p>A transmissão pode ocorrer pelo contato direto com lesões, fluidos corporais ou objetos e tecidos contaminados.</p></article>
+      <article class="card"><div class="icon">🩺</div><h3>Há atendimento disponível</h3><p>Serviços de saúde podem avaliar sintomas, orientar cuidados e indicar os próximos passos.</p></article>
+    </div>
+  </section>
+  <section id="sintomas">
+    <div class="section-head"><span class="kicker">02 · Reconheça</span><h2>Quais são os sintomas?</h2><p>Os sinais podem variar de pessoa para pessoa. A presença de sintomas não confirma Mpox: é necessária avaliação de um profissional de saúde.</p></div>
+    <div class="split">
+      <div class="panel"><span class="tag">Sinais possíveis</span><ul><li>Erupções ou lesões na pele, que podem surgir em diferentes partes do corpo.</li><li>Febre e dor de cabeça.</li><li>Dores musculares e nas costas.</li><li>Ínguas (linfonodos inchados).</li><li>Cansaço e mal-estar.</li></ul></div>
+      <div class="panel white"><h3>Quando procurar atendimento?</h3><p>Procure orientação de um serviço de saúde se notar lesões ou sintomas compatíveis, especialmente após contato próximo com alguém diagnosticado ou com suspeita.</p><p>Até receber orientação, evite contato físico próximo e não compartilhe toalhas, roupas ou roupas de cama.</p></div>
+    </div>
+  </section>
+  <section id="prevencao">
+    <div class="section-head"><span class="kicker">03 · Cuide-se</span><h2>Como reduzir o risco?</h2><p>Medidas simples ajudam a diminuir a possibilidade de transmissão.</p></div>
+    <div class="cards">
+      <article class="card"><div class="icon">🧼</div><h3>Higienize as mãos</h3><p>Lave as mãos com água e sabão ou use preparação alcoólica quando indicado.</p></article>
+      <article class="card"><div class="icon">🧺</div><h3>Não compartilhe objetos pessoais</h3><p>Evite compartilhar toalhas, roupas, lençóis e objetos que possam ter contato com lesões.</p></article>
+      <article class="card"><div class="icon">🫶</div><h3>Evite contato com lesões</h3><p>Evite contato direto com lesões de pele de pessoas com suspeita ou diagnóstico até a liberação do serviço de saúde.</p></article>
+    </div>
+  </section>
+  <section id="duvidas">
+    <div class="section-head"><span class="kicker">04 · Perguntas frequentes</span><h2>Dúvidas comuns</h2><p>Respostas introdutórias. Para orientações individuais, procure um profissional de saúde.</p></div>
+    <div class="faq"><button aria-expanded="false" onclick="faq(this)">Mpox é transmitida pelo ar como uma gripe? <span>＋</span></button><p>A transmissão está associada principalmente ao contato próximo, direto ou prolongado, incluindo contato com lesões, fluidos e materiais contaminados. Consulte fontes oficiais para orientações atualizadas.</p></div>
+    <div class="faq"><button aria-expanded="false" onclick="faq(this)">Qualquer pessoa pode pegar Mpox? <span>＋</span></button><p>Sim. Qualquer pessoa que tenha contato próximo com alguém infectado pode estar exposta. Não é correto associar a doença a uma identidade ou grupo específico.</p></div>
+    <div class="faq"><button aria-expanded="false" onclick="faq(this)">Existe vacina? <span>＋</span></button><p>Existem vacinas usadas em estratégias específicas de prevenção. A indicação e a disponibilidade dependem das orientações das autoridades de saúde. Confira as informações atuais no Ministério da Saúde.</p></div>
+    <div class="faq"><button aria-expanded="false" onclick="faq(this)">Este site consegue dizer se estou com Mpox? <span>＋</span></button><p>Não. Um site não pode confirmar diagnóstico. Se você está preocupado com sintomas ou exposição, procure um serviço de saúde.</p></div>
+  </section>
+  <section id="fontes">
+    <div class="section-head"><span class="kicker">05 · Consulte</span><h2>Fontes oficiais</h2><p>As informações devem ser revisadas periodicamente. Consulte diretamente as autoridades para orientações e atualizações.</p></div>
+    <div class="sources"><a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox" target="_blank" rel="noopener noreferrer">Ministério da Saúde ↗</a><a href="https://www.who.int/news-room/fact-sheets/detail/mpox" target="_blank" rel="noopener noreferrer">Organização Mundial da Saúde ↗</a></div>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div><strong>Mpox em Foco</strong><p>Informação responsável para todos.</p><p class="disclaimer">Conteúdo educativo. Não substitui consulta, diagnóstico ou tratamento profissional. Revise as informações com fontes oficiais antes de publicar.</p></div>
+    <div><p><a href="#inicio">Voltar ao início ↑</a></p><p>© 2026 Mpox em Foco · Projeto informativo</p></div>
+  </div>
+</footer>
+<script>
+function toggleMenu(){const n=document.getElementById('nav'),b=document.querySelector('.menu');const o=n.classList.toggle('open');b.setAttribute('aria-expanded',String(o))}
+function faq(button){const p=button.nextElementSibling;const open=button.getAttribute('aria-expanded')==='true';button.setAttribute('aria-expanded',String(!open));p.hidden=open;button.querySelector('span').textContent=open?'＋':'−'}
+document.querySelectorAll('.faq p').forEach(p=>p.hidden=true);
+</script>
+</body>
+</html>
